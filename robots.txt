@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mypewpal.org/sitemap.xml
