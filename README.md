@@ -11,8 +11,8 @@ Atkinson Hyperlegible for body text.
 - `img/shots/` holds the App Store 6.9-inch screenshots (Drive: "store media
   2026-12-03" > iphone69), resized to 540 x 1173 WebP. Replace them when the
   store art changes and keep the file names in order.
-- `img/levi/` and `img/stories/` come from the app repo (Pew-Pal-Expo,
-  `assets/art/levi` and `assets/art/story`).
+- `img/levi/` comes from the app repo (Pew-Pal-Expo, `assets/art/levi`). The
+  site uses the cartoon Levi art only, not the painted story pictures.
 - `privacy.html` and `support.html` carry the policy text from the
   Sermon-Sidekick repo (`portal/pewpal-privacy.html`, `portal/pewpal-support.html`).
   Change the wording there and here together.

@@ -179,13 +179,6 @@ section { padding: 72px 0; }
 .band.violet { background: var(--violet); }
 
 /* stories */
-.covers { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; margin: 0 0 34px; list-style: none; padding: 0; }
-.covers li { margin: 0; }
-.covers img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 18px; border: 3px solid #fffaf0; box-shadow: 0 6px 0 rgba(107, 74, 51, .2); }
-.covers li:nth-child(odd) img { transform: rotate(-2deg); }
-.covers li:nth-child(even) img { transform: rotate(1.6deg); }
-.covers span { display: block; text-align: center; font: 500 15px/1.25 var(--title); margin-top: 10px; }
-@media (max-width: 860px) { .covers { grid-template-columns: repeat(3, 1fr); } }
 .testaments { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
 .testaments h3 { font-size: 26px; margin-bottom: 14px; }
 .testaments ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
