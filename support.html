@@ -16,7 +16,7 @@
   <div class="wrap">
     <div class="topbar">
       <a class="brand" href="./"><img src="img/icon.webp" width="46" height="46" alt="">My Pew Pal</a>
-      <nav class="topnav" aria-label="Main"><a href="./">Home</a><a href="support">Support</a><a href="privacy">Privacy</a><a class="get" href="https://apps.apple.com/app/id6788168775">Get the app</a></nav>
+      <nav class="topnav" aria-label="Main"><a href="./">Home</a><a href="support">Support</a><a href="privacy">Privacy</a><a class="get" data-store href="https://apps.apple.com/app/id6788168775">Get the app</a></nav>
     </div>
     <div class="page-head"><h1>Support</h1><p>We’re here to help grown-ups with My Pew Pal.</p></div>
   </div>
@@ -40,5 +40,6 @@
     <p class="fine">© 2026 AGC Studios LLC · Made in Ohio.</p>
   </div>
 </footer>
+<script>if(/Android/i.test(navigator.userAgent))document.querySelectorAll("a[data-store]").forEach(function(a){a.href="https://play.google.com/store/apps/details?id=com.cj.mypewpal"});</script>
 </body>
 </html>
